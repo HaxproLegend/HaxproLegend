@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/HaxproLegend/HaxproLegend/main/assets/profile-banner.svg" alt="Aranya Datta — software, systems, visual design" width="100%" />
+  <img src="https://raw.githubusercontent.com/HaxproLegend/HaxproLegend/main/assets/banner.svg" alt="Aranya Datta — software, systems, visual design" width="100%" />
   <br />
   <a href="https://github.com/HaxproLegend/My-Personal-Webpage"><strong>PORTFOLIO ↗</strong></a>
   &nbsp; · &nbsp;
