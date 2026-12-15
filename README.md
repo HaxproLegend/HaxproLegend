@@ -18,10 +18,10 @@
   Currently learning through web apps, algorithms, physical computing, and visual storytelling.
 </p>
 
+### 04 — Toolkit
+
 <p align="center">
-  <img src="https://img.shields.io/badge/BUILDING-SOFTWARE-e8ff00?style=for-the-badge&labelColor=0a0a0a" alt="Building software" />
-  <img src="https://img.shields.io/badge/EXPLORING-SYSTEMS-e8ff00?style=for-the-badge&labelColor=0a0a0a" alt="Exploring systems" />
-  <img src="https://img.shields.io/badge/DESIGNING-EXPERIENCES-e8ff00?style=for-the-badge&labelColor=0a0a0a" alt="Designing experiences" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,python,flask,postgres,sqlite,git,github,arduino&theme=dark" alt="HTML, CSS, JavaScript, React, Python, Flask, PostgreSQL, SQLite, Git, GitHub, and Arduino" />
 </p>
 
 ---
@@ -67,16 +67,11 @@
   </tr>
 </table>
 
+<p align="center"><sub>CURIOUS BY DEFAULT &nbsp;·&nbsp; BUILDING ONE PROJECT AT A TIME</sub></p>
+
+
 ### 03 — Contribution trail
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/HaxproLegend/HaxproLegend/output/github-contribution-grid-snake-dark.svg" alt="A snake moving across my GitHub contribution graph" width="100%" />
 </p>
-
-### 04 — Toolkit
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,python,flask,postgres,sqlite,git,github,arduino&theme=dark" alt="HTML, CSS, JavaScript, React, Python, Flask, PostgreSQL, SQLite, Git, GitHub, and Arduino" />
-</p>
-
-<p align="center"><sub>CURIOUS BY DEFAULT &nbsp;·&nbsp; BUILDING ONE PROJECT AT A TIME</sub></p>
